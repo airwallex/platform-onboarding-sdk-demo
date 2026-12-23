@@ -30,6 +30,7 @@ const App: React.FC = () => {
           codeVerifier,
           env: process.env.API_ENV as 'prod',
           clientId: process.env.CLIENT_ID as string,
+          loginAs: process.env.PLATFORM_ACCOUNT_ID as string,
           enabledElements: ['kyc', 'kycRfi', 'transactionRfi', 'paymentEnablementRfi', 'paymentsKyb'],
         });
         setInitialized(true);

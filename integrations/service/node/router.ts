@@ -16,9 +16,10 @@ router.post("/getAuthCode", async (req, res, next) => {
         headers: {
           "x-client-id": process.env.CLIENT_ID,
           "x-api-key": process.env.CLIENT_API_KEY,
+          "x-login-as": process.env.PLATFORM_ACCOUNT_ID,
           "Content-Type": "application/json",
         },
-      }
+      },
     );
     const configs = {
       headers: {
@@ -32,7 +33,7 @@ router.post("/getAuthCode", async (req, res, next) => {
     const { data: authResponse } = await authorizeConnectedAccount(
       accountId,
       codeChallenge,
-      configs
+      configs,
     );
     res.send(authResponse.authorization_code);
   } catch (e) {

@@ -7,10 +7,10 @@
   resolved "https://registry.yarnpkg.com/@airwallex/airtracker/-/airtracker-3.1.0.tgz#8027374f8d79e054a2d4655f66786414265b1a8f"
   integrity sha512-p5jKvt/ptGTBq4J0+kY85pM0JCu0oYR7Jc4e6t56w7FO64XbooN97LaP2C00BT6xOlEVsYtTwgZqi6BUBiutbg==
 
-"@airwallex/components-sdk@^1.27.2":
-  version "1.27.2"
-  resolved "https://registry.yarnpkg.com/@airwallex/components-sdk/-/components-sdk-1.27.2.tgz#2dbb16b2c94cf10c733a2ceaa8b55d2de43bb61f"
-  integrity sha512-yw6P8vjoPCsMHdEpqkQ0qHqHw1hAhJC656oNepurRTwvM5GlyizeGPmC2qdkf1GW/3XEn3xqebFz3aiGG0Zq2w==
+"@airwallex/components-sdk@^1.38.0":
+  version "1.38.0"
+  resolved "https://registry.yarnpkg.com/@airwallex/components-sdk/-/components-sdk-1.38.0.tgz#7abc4539108112c969b859b36118ec041d8dbc15"
+  integrity sha512-/L2ilEuod7JUCAu2O6kKP/W8Ie74rShMl4ZL9FXmel1I0eVIoroHHFEOqLX8PZ5ZRJ/AcmTKGlV3MIJ0WwuJ/A==
   dependencies:
     "@airwallex/airtracker" "^3.0.0"
 
